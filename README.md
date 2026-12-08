@@ -1,6 +1,6 @@
 # resumecheck
 
-![tests](https://github.com/anishpentyala/resumecheck/actions/workflows/ci.yml/badge.svg)
+![tests](https://github.com/zq9hlt0/resumecheck/actions/workflows/ci.yml/badge.svg)
 
 Verify that **checkpoint-and-resume training matches uninterrupted training**.
 
